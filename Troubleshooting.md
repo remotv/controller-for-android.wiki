@@ -13,6 +13,8 @@ A few issues may cause this. Make sure to check:
 
 - Channel ID: If this is incorrect, the robot cannot connect to your created server. This field accepts channel id or channel name.
 
+- Check your phone's internet connection and internet speed. Speedtest.net is a good site/app for this, but googling `speed test` also brings up a speed test utility as well. Recommended minimum connection for 640x480 is about .7-2MBps
+
 ## Dev Mode does not work (`.devmode on`/`.devmode off`) ##
 
 - Make sure you have added your username to the `server owner username` field in the settings under `Connection`
