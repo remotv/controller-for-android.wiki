@@ -57,6 +57,13 @@ Given that the API key is huge, there are a few options that can be used.
  
  - typing `.estop` in the chat. Will send a `stop` command to the hardware then kill the app forcibly
 
+### Connection Options ###
+
+ - Bluetooth Classic (less than 4.0 guaranteed), HC04 would work. Please pair the bluetooth device in settings first, then setup in this app
+ - USB Serial (Not working on Android Things 1.0.3 rpi3) (https://github.com/felHR85/UsbSerial#devices-supported)
+
+ - RemoBroadcaster. Sends a system broadcast that other apps can see and intercept. Allows for building an external app that works with Remo.TV Controller for Android. Please view the list of apps known to support this [here](https://github.com/remotv/controller-for-android/wiki/External-apps-that-support-Remo.TV-Controller-for-Android-control-packets)
+
 ### App Permissions ###
 
 #### Location ####
@@ -70,13 +77,6 @@ Needed to stream the camera. Only requested if camera is enabled in settings
 #### Microphone ####
 
 Needed to stream the microphone. Only requested if the mic is enabled in settings
-
-### Connection Options ###
-
- - Bluetooth Classic (less than 4.0 guaranteed), HC04 would work. Please pair the bluetooth device in settings first, then setup in this app
- - USB Serial (Not working on Android Things 1.0.3 rpi3) (https://github.com/felHR85/UsbSerial#devices-supported)
-
- - RemoBroadcaster. Sends a system broadcast that other apps can see and intercept. Allows for building an external app that works with Remo.TV Controller for Android. Please view the list of apps known to support this [here](https://github.com/remotv/controller-for-android/wiki/External-apps-that-support-Remo.TV-Controller-for-Android-control-packets)
 
 ### Toubleshooting ###
 
