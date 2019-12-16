@@ -9,7 +9,7 @@ Given that the API key is huge, there are a few options that can be used.
 
 1. Use this python script to paste in the api key and channel name (Requires ADB). https://github.com/remotv/controller-for-android/blob/master/scripts/api-token-pusher.py . Make sure that the app is not running and there is only one android device connected! This was made for python 3, and may cause issues on python 2 that will not be addressed
 
-2. remotely connect to the device using https://github.com/Genymobile/scrcpy to paste it in (Requires ADB)
+2. remotely connect to the device using https://github.com/Genymobile/scrcpy to paste it in (Requires ADB, but should be bundled with it)
 
 3. Log into the site on the phone, copy the key, and go back to the app and paste it in
 
